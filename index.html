@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SouRov Travel - Explore Your Travel</title>
+
+    <!-- Meta tags for SEO -->
+    <meta name="description"
+        content="Explore your travel dreams with SouRov Travel. Find popular tours, customized deals, and premium destinations for an unforgettable experience.">
+    <meta name="keywords"
+        content="travel agency, tours, packages, destination, travel guide, book hotel, best travel deals">
+
+    <!-- Font Awesome CDN for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Local Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header / Navigation Bar -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <a href="#" class="logo" id="site-logo">
+                    <img src="Images/Group 40071 (2).png" alt="SouRov Travel Logo">
+                    SouRov <span>Travel</span>
+                </a>
+
+                <!-- Pure CSS mobile menu toggle -->
+                <input type="checkbox" id="menu-btn" class="menu-toggle">
+                <label for="menu-btn" class="hamburger" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </label>
+
+                <ul class="nav-menu">
+                    <li><a href="#" class="nav-link active">Home</a></li>
+                    <li><a href="#tours" class="nav-link">Packages</a></li>
+                    <li><a href="#why-us" class="nav-link">Testimonial</a></li>
+                    <li><a href="#deals" class="nav-link">Blog</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <div class="hero-banner">
+                    <div class="hero-content">
+                        <h1>Explore Your Travel</h1>
+                        <p>Dolor sit amet consectetur. Dignissim eget accumsan porttitor risus scelerisque. Cras leo
+                            integer facilisi elementum tempor sodales platea.</p>
+                    </div>
+
+                    <!-- Search Form -->
+                    <div class="search-container">
+                        <form class="search-form" onsubmit="return false;">
+                            <div class="search-input-group">
+                                <input type="text" placeholder="Where go" id="search-location" required>
+                            </div>
+                            <div class="search-input-group">
+                                <select id="search-when" required>
+                                    <option value="" disabled selected>When</option>
+                                    <option value="july">July 2026</option>
+                                    <option value="august">August 2026</option>
+                                    <option value="september">September 2026</option>
+                                </select>
+                            </div>
+                            <div class="search-input-group">
+                                <select id="search-type" required>
+                                    <option value="" disabled selected>Select Type</option>
+                                    <option value="adventure">Adventure</option>
+                                    <option value="leisure">Leisure</option>
+                                    <option value="cultural">Cultural</option>
+                                </select>
+                            </div>
+                            <button class="btn btn-primary" id="search-submit">
+                                <i class="fa-solid fa-magnifying-glass"></i> Find Now
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Popular Tours Section -->
+        <section class="popular-tours" id="tours">
+            <div class="container">
+                <div class="tours-layout">
+                    <div class="tours-content">
+                        <h2>Our Popular Tours</h2>
+                        <p>Tempus integer platea ultrices elementum risus gravida. Malesuada cras sed vitae gravida
+                            facilisis eget. Amet elementum non non platea integer.</p>
+                        <ul class="tours-list">
+                            <li>Feugiat donec pretium lorem elementum diam convallis.</li>
+                            <li>Aenean elementum non non platea.</li>
+                            <li>Feugiat donec pretium lorem elementum diam convallis.</li>
+                        </ul>
+                        <p>Amet elementum non non platea integer feugiat donec pretium lorem elementum diam convallis.
+                            Lorem ipsum dolor sit amet consectetur.</p>
+                        <button class="btn btn-primary" id="read-more-tours">Read More</button>
+                    </div>
+                    <div class="tours-image">
+                        <img src="Images/Rectangle 4.png" alt="Popular Snowy Mountain Tour">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Choose Your Destination Section -->
+        <section class="destinations">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2>Choose Your Destination</h2>
+                    <p>Dolor sit amet consectetur. Dignissim eget accumsan porttitor risus scelerisque. Cras leo integer
+                        facilisi elementum tempor sodales platea.</p>
+                </div>
+
+                <div class="destination-grid">
+                    <!-- Row 1: Maldives & Indonesia -->
+                    <div class="destination-card col-6">
+                        <img src="Images/Rectangle 5.png" alt="Maldives Destination">
+                        <div class="destination-overlay">
+                            <h3>Maldives</h3>
+                        </div>
+                    </div>
+                    <div class="destination-card col-6">
+                        <img src="Images/Rectangle 8.png" alt="Indonesia Destination">
+                        <div class="destination-overlay">
+                            <h3>Indonesia</h3>
+                        </div>
+                    </div>
+
+                    <!-- Row 2: Sri Lanka, North America, Kashmir -->
+                    <div class="destination-card col-4">
+                        <img src="Images/Rectangle 6.png" alt="Sri Lanka Destination">
+                        <div class="destination-overlay">
+                            <h3>Sri Lanka</h3>
+                        </div>
+                    </div>
+                    <div class="destination-card col-5">
+                        <img src="Images/Rectangle 7.png" alt="North America Destination">
+                        <div class="destination-overlay">
+                            <h3>North America</h3>
+                        </div>
+                    </div>
+                    <div class="destination-card col-3">
+                        <img src="Images/Rectangle 9.png" alt="Kashmir Destination">
+                        <div class="destination-overlay">
+                            <h3>Kashmir</h3>
+                        </div>
+                    </div>
+
+                    <!-- Row 3: Bangladesh & Bandarban -->
+                    <div class="destination-card col-4">
+                        <img src="Images/Rectangle 11.png" alt="Bangladesh Destination">
+                        <div class="destination-overlay">
+                            <h3>Bangladesh</h3>
+                        </div>
+                    </div>
+                    <div class="destination-card col-8">
+                        <img src="Images/Rectangle 10.png" alt="Bandarban Destination">
+                        <div class="destination-overlay">
+                            <h3>Bandarban</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us Section -->
+        <section class="why-choose-us" id="why-us">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2>Why Choose Us</h2>
+                    <p>Dolor sit amet consectetur. Dignissim eget accumsan porttitor risus scelerisque. Cras leo integer
+                        facilisi elementum tempor sodales platea.</p>
+                </div>
+
+                <div class="why-grid">
+                    <div class="why-card hotel">
+                        <div class="why-icon" style="color: #FBBC05;">
+                            <i class="fa-solid fa-hotel"></i>
+                        </div>
+                        <h3>Handpicked Hotels</h3>
+                        <p>Amet elementum non non platea integer feugiat donec pretium lorem elementum diam convallis.
+                            Lorem ipsum dolor sit amet consectetur.</p>
+                    </div>
+
+                    <div class="why-card service">
+                        <div class="why-icon" style="color: #2F80ED;">
+                            <i class="fa-solid fa-map-location-dot"></i>
+                        </div>
+                        <h3>World Class Service</h3>
+                        <p>Amet elementum non non platea integer feugiat donec pretium lorem elementum diam convallis.
+                            Lorem ipsum dolor sit amet consectetur.</p>
+                    </div>
+
+                    <div class="why-card price">
+                        <div class="why-icon" style="color: #EB5757;">
+                            <i class="fa-solid fa-hand-holding-dollar"></i>
+                        </div>
+                        <h3>Best Price Guarantee</h3>
+                        <p>Amet elementum non non platea integer feugiat donec pretium lorem elementum diam convallis.
+                            Lorem ipsum dolor sit amet consectetur.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Deals & Discounts Section -->
+        <section class="deals" id="deals">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2>Deals & Discounts</h2>
+                    <p>Dolor sit amet consectetur. Dignissim eget accumsan porttitor risus scelerisque. Cras leo integer
+                        facilisi elementum tempor sodales platea.</p>
+                </div>
+
+                <div class="deals-container">
+                    <!-- Deal 1 -->
+                    <div class="deal-card deal-1">
+                        <div class="deal-overlay-card">
+                            <div class="deal-tags">
+                                <span class="deal-tag"><i class="fa-regular fa-clock"></i> 7 Days / 6 Nights</span>
+                                <span class="deal-tag accent"><i class="fa-solid fa-user-group"></i> Max: 4
+                                    People</span>
+                                <span class="deal-tag warning"><i class="fa-solid fa-star"></i> 5 Star</span>
+                            </div>
+                            <h3>Tour to Santorini</h3>
+                            <p>Amet elementum non non platea integer feugiat donec pretium lorem elementum diam
+                                convallis.</p>
+                            <div class="deal-price">Price: $1300 - $1500</div>
+                            <button class="btn btn-primary" id="book-santorini">Book Now</button>
+                        </div>
+                    </div>
+
+                    <!-- Deal 2 -->
+                    <div class="deal-card deal-2">
+                        <div class="deal-overlay-card">
+                            <div class="deal-tags">
+                                <span class="deal-tag"><i class="fa-regular fa-clock"></i> 7 Days / 6 Nights</span>
+                                <span class="deal-tag accent"><i class="fa-solid fa-user-group"></i> Max: 4
+                                    People</span>
+                                <span class="deal-tag warning"><i class="fa-solid fa-star"></i> 5 Star</span>
+                            </div>
+                            <h3>Tour to Florence</h3>
+                            <p>Amet elementum non non platea integer feugiat donec pretium lorem elementum diam
+                                convallis.</p>
+                            <div class="deal-price">Price: $1300 - $1500</div>
+                            <button class="btn btn-primary" id="book-florence">Book Now</button>
+                        </div>
+                    </div>
+
+                    <!-- Deal 3 -->
+                    <div class="deal-card deal-3">
+                        <div class="deal-overlay-card">
+                            <div class="deal-tags">
+                                <span class="deal-tag"><i class="fa-regular fa-clock"></i> 7 Days / 6 Nights</span>
+                                <span class="deal-tag accent"><i class="fa-solid fa-user-group"></i> Max: 4
+                                    People</span>
+                                <span class="deal-tag warning"><i class="fa-solid fa-star"></i> 5 Star</span>
+                            </div>
+                            <h3>Tour to Santorini</h3>
+                            <p>Amet elementum non non platea integer feugiat donec pretium lorem elementum diam
+                                convallis.</p>
+                            <div class="deal-price">Price: $1300 - $1500</div>
+                            <button class="btn btn-primary" id="book-santorini-2">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="deals-action">
+                    <button class="btn btn-primary" id="see-all-packages">See All Packages</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- A Simple Perfect Place Section (Video Promo) -->
+        <section class="video-promo">
+            <div class="container">
+                <div class="video-layout">
+                    <div class="video-content">
+                        <h2>A Simple Perfect Place To Get Lost</h2>
+                        <p>Dolor sit amet consectetur. Dignissim eget accumsan porttitor risus scelerisque. Cras leo
+                            integer facilisi elementum tempor sodales platea.</p>
+                        <ul class="video-features">
+                            <li>
+                                <h4>Aenean elementum non non platea.</h4>
+                                <p>Lorem ipsum dolor sit amet consectetur adipiscing elit donec pretium lorem.</p>
+                            </li>
+                            <li>
+                                <h4>Feugiat donec pretium lorem elementum diam.</h4>
+                                <p>Lorem ipsum dolor sit amet consectetur adipiscing elit donec pretium lorem.</p>
+                            </li>
+                        </ul>
+                        <button class="btn btn-primary" id="see-more-video">See More</button>
+                    </div>
+
+                    <div class="video-container">
+                        <div class="video-preview">
+                            <div class="video-play-btn">
+                                <i class="fa-solid fa-play"></i>
+                            </div>
+                            <h3>Watch Our Product Video</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter Section -->
+        <section class="newsletter" id="contact">
+            <div class="container">
+                <div class="newsletter-layout">
+                    <div class="newsletter-card">
+                        <h3>Newsletter</h3>
+                        <p>Get travel deals and updates straight to your inbox.</p>
+                        <form class="newsletter-form" onsubmit="return false;">
+                            <input type="text" placeholder="Enter your name" id="newsletter-name" required>
+                            <input type="email" placeholder="Enter your email" id="newsletter-email" required>
+                            <button class="btn btn-primary" id="newsletter-submit">Subscribe</button>
+                        </form>
+                    </div>
+                    <div class="newsletter-image-container">
+                        <img src="Images/Rectangle 8 (1).png" alt="Scenic Canyon View">
+                        <div class="discount-badge">
+                            Travel Association
+                            <span>Save up to 70%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="container">
+            <div class="footer-logo">
+                <img src="Images/Group 40071 (2).png" alt="Hero Travel Logo">
+                SouRov <span>Travel</span>
+            </div>
+            <p class="footer-text">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam nec arcu id elit accumsan egestas.
+                Pellentesque id justo et sapien sodales cursus.
+            </p>
+            <div class="social-links">
+                <a href="#" class="social-link" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#" class="social-link" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" class="social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+            <div class="footer-divider"></div>
+            <p class="copyright">&copy; 2026 SouRov Travel. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
